@@ -1,0 +1,3 @@
+ALTER TABLE vaccinations 
+ADD COLUMN next_due_date DATE DEFAULT NULL,
+ADD COLUMN phone_number VARCHAR(20) DEFAULT NULL;
